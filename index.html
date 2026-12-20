@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glam Haus Studio & Academy | Seawoods, Navi Mumbai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            champagne: '#FBF7F0',
+            darkmoss: '#1E2522',
+            gold: '#D4AF37',
+            roseblush: '#FFF0F3',
+            deeprose: '#D6336C',
+            cream: '#FAF4EC',
+            charcoal: '#232323',
+            goldsoft: '#DFB46E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .gold-grid {
+      background: linear-gradient(135deg, #FAF4EC 0%, #FFF0F3 50%, #F5EFEB 100%);
+      position: relative;
+    }
+    .gold-grid::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(212,175,55,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212,175,55,0.06) 1px, transparent 1px);
+      background-size: 26px 26px;
+      pointer-events: none;
+    }
+    .btn-luxury {
+      border: 2px solid #1E2522;
+      box-shadow: 4px 4px 0px #1E2522;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-luxury:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0px #1E2522;
+    }
+    .btn-luxury:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #1E2522;
+    }
+    @keyframes subtleFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(4deg); }
+    }
+    .float-icon { animation: subtleFloat 4.5s ease-in-out infinite; }
+    .tab-active {
+      background-color: #1E2522 !important;
+      color: #FFFFFF !important;
+      border-color: #1E2522 !important;
+    }
+  </style>
+</head>
+<body class="bg-champagne text-darkmoss font-sans antialiased overflow-x-hidden">
+
+  <!-- TOP BAR -->
+  <div class="bg-darkmoss text-white text-xs sm:text-sm font-bold py-2.5 px-4 text-center tracking-wide border-b-2 border-darkmoss">
+    ✨ Glam Haus Seawoods • Nail Extensions • Bridal Makeup • Academy Open for Batches
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-30 bg-champagne/90 backdrop-blur-md border-b-2 border-darkmoss/10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="leading-tight">
+        <p class="font-serif font-bold text-lg sm:text-xl text-darkmoss tracking-tight">GLAM HAUS</p>
+        <p class="text-[10px] font-bold uppercase tracking-widest text-goldsoft -mt-0.5">STUDIO &amp; ACADEMY • SEAWOODS</p>
+      </a>
+      <button onclick="openBookingModal('Studio Appointment')" class="btn-luxury px-4 py-2 rounded-xl bg-darkmoss text-white text-xs sm:text-sm font-bold">
+        Book Slot
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="gold-grid px-4 sm:px-6 pt-14 pb-16 sm:pt-20 sm:pb-24 text-center border-b-2 border-darkmoss relative overflow-hidden">
+      <span class="hidden sm:block absolute top-12 left-16 text-3xl float-icon select-none">💅</span>
+      <span class="hidden sm:block absolute top-16 right-16 text-3xl float-icon select-none">✨</span>
+      <span class="hidden sm:block absolute bottom-12 left-20 text-2xl float-icon select-none">💄</span>
+      <span class="hidden sm:block absolute bottom-14 right-20 text-2xl float-icon select-none">✂️</span>
+
+      <div class="relative z-10 max-w-2xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border-2 border-darkmoss text-xs font-bold shadow-sm mb-6">
+          <span class="text-amber-500">★ 4.9 (28 Reviews)</span>
+          <span class="text-darkmoss/30">|</span>
+          <span class="text-goldsoft font-extrabold">Seawoods West, Sector 42</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl font-bold text-darkmoss leading-[1.1]">
+          Luxury Nails, Makeup &amp;<br />
+          <span class="italic text-goldsoft">Professional Academy</span>
+        </h1>
+
+        <p
