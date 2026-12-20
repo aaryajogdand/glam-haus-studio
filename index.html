@@ -3,27 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Glam Haus Studio & Academy | Seawoods, Navi Mumbai</title>
+  <title>Glam Haus Studio &amp; Academy | Seawoods, Navi Mumbai</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            champagne: '#FBF7F0',
-            darkmoss: '#1E2522',
-            gold: '#D4AF37',
-            roseblush: '#FFF0F3',
-            deeprose: '#D6336C',
-            cream: '#FAF4EC',
-            charcoal: '#232323',
-            goldsoft: '#DFB46E',
+            ivory: '#FAF7F2',
+            champagne: '#EFE6D8',
+            espresso: '#26211D',
+            gold: '#A8824B',
+            rosewood: '#8C4A5A',
           },
           fontFamily: {
-            serif: ['"Playfair Display"', 'serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           }
         }
@@ -31,83 +28,291 @@
     }
   </script>
   <style>
-    .gold-grid {
-      background: linear-gradient(135deg, #FAF4EC 0%, #FFF0F3 50%, #F5EFEB 100%);
-      position: relative;
+    .haus-hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(168, 130, 75, 0.16), transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(140, 74, 90, 0.10), transparent 50%),
+        #FAF7F2;
     }
-    .gold-grid::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(to right, rgba(212,175,55,0.06) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(212,175,55,0.06) 1px, transparent 1px);
-      background-size: 26px 26px;
-      pointer-events: none;
-    }
-    .btn-luxury {
-      border: 2px solid #1E2522;
-      box-shadow: 4px 4px 0px #1E2522;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-    .btn-luxury:hover {
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0px #1E2522;
-    }
-    .btn-luxury:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0px #1E2522;
-    }
-    @keyframes subtleFloat {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50% { transform: translateY(-6px) rotate(4deg); }
-    }
-    .float-icon { animation: subtleFloat 4.5s ease-in-out infinite; }
-    .tab-active {
-      background-color: #1E2522 !important;
-      color: #FFFFFF !important;
-      border-color: #1E2522 !important;
+    .gold-ring {
+      box-shadow: inset 0 0 0 1px rgba(168, 130, 75, 0.45);
     }
   </style>
 </head>
-<body class="bg-champagne text-darkmoss font-sans antialiased overflow-x-hidden">
+<body class="bg-ivory text-espresso font-sans antialiased overflow-x-hidden">
 
   <!-- TOP BAR -->
-  <div class="bg-darkmoss text-white text-xs sm:text-sm font-bold py-2.5 px-4 text-center tracking-wide border-b-2 border-darkmoss">
-    ✨ Glam Haus Seawoods • Nail Extensions • Bridal Makeup • Academy Open for Batches
+  <div class="bg-espresso text-ivory text-xs py-2 px-4 text-center tracking-wide">
+    4.9 ★ Rated in Seawoods • Nail Extensions, Makeup, Hair &amp; Academy • Open Daily till 9 PM
   </div>
 
-  <!-- NAVBAR -->
-  <header class="sticky top-0 z-30 bg-champagne/90 backdrop-blur-md border-b-2 border-darkmoss/10">
+  <!-- HEADER -->
+  <header class="sticky top-0 z-30 bg-ivory/90 backdrop-blur-md border-b border-gold/25">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="leading-tight">
-        <p class="font-serif font-bold text-lg sm:text-xl text-darkmoss tracking-tight">GLAM HAUS</p>
-        <p class="text-[10px] font-bold uppercase tracking-widest text-goldsoft -mt-0.5">STUDIO &amp; ACADEMY • SEAWOODS</p>
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full border border-gold flex items-center justify-center font-serif font-bold text-lg text-gold">
+          GH
+        </div>
+        <div class="leading-tight">
+          <p class="font-serif font-bold text-xl tracking-wide text-espresso">Glam Haus</p>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-gold font-bold -mt-0.5">Studio &amp; Academy</p>
+        </div>
       </a>
-      <button onclick="openBookingModal('Studio Appointment')" class="btn-luxury px-4 py-2 rounded-xl bg-darkmoss text-white text-xs sm:text-sm font-bold">
-        Book Slot
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-espresso/80">
+        <a href="#services" class="hover:text-gold transition">Services</a>
+        <a href="#academy" class="hover:text-gold transition">Academy</a>
+        <a href="#visit" class="hover:text-gold transition">Location</a>
+      </nav>
+      <button onclick="openModal('Studio Appointment')" class="px-4 py-2 rounded-full bg-espresso text-ivory text-xs sm:text-sm font-semibold hover:bg-gold transition">
+        Book Now
       </button>
     </div>
   </header>
 
   <main>
-    <!-- HERO SECTION -->
-    <section class="gold-grid px-4 sm:px-6 pt-14 pb-16 sm:pt-20 sm:pb-24 text-center border-b-2 border-darkmoss relative overflow-hidden">
-      <span class="hidden sm:block absolute top-12 left-16 text-3xl float-icon select-none">💅</span>
-      <span class="hidden sm:block absolute top-16 right-16 text-3xl float-icon select-none">✨</span>
-      <span class="hidden sm:block absolute bottom-12 left-20 text-2xl float-icon select-none">💄</span>
-      <span class="hidden sm:block absolute bottom-14 right-20 text-2xl float-icon select-none">✂️</span>
-
-      <div class="relative z-10 max-w-2xl mx-auto">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border-2 border-darkmoss text-xs font-bold shadow-sm mb-6">
-          <span class="text-amber-500">★ 4.9 (28 Reviews)</span>
-          <span class="text-darkmoss/30">|</span>
-          <span class="text-goldsoft font-extrabold">Seawoods West, Sector 42</span>
+    <!-- HERO -->
+    <section class="haus-hero px-4 sm:px-6 py-16 sm:py-24 border-b border-gold/20">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-7">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold font-bold mb-3">
+            Sector 42, Seawoods West
+          </p>
+          <h1 class="font-serif text-4xl sm:text-6xl font-bold leading-[1.03] text-espresso">
+            Refined Beauty.<br />
+            <span class="italic text-rosewood">Crafted</span> to Teach &amp; Shine.
+          </h1>
+          <p class="mt-5 text-sm sm:text-base text-espresso/75 leading-relaxed max-w-xl">
+            From custom nail extensions and editorial nail art to hair styling, bridal makeup, and hands-on beauty training—all under one roof in Seawoods.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <button onclick="openModal('Nail Extensions & Art')" class="px-6 py-3.5 rounded-full bg-espresso text-ivory text-sm font-semibold hover:bg-gold transition">
+              Book Studio Slot
+            </button>
+            <button onclick="openModal('Academy Course Inquiry')" class="px-6 py-3.5 rounded-full bg-white border border-gold text-espresso text-sm font-semibold hover:bg-champagne transition">
+              Enroll in Academy
+            </button>
+          </div>
+          <p class="mt-4 text-xs text-espresso/55">
+            *Sample menu &amp; batch outlines shown for demo; final quote confirms on WhatsApp.
+          </p>
         </div>
 
-        <h1 class="font-serif text-4xl sm:text-6xl font-bold text-darkmoss leading-[1.1]">
-          Luxury Nails, Makeup &amp;<br />
-          <span class="italic text-goldsoft">Professional Academy</span>
-        </h1>
+        <!-- MONOGRAM HIGHLIGHT CARD -->
+        <div class="md:col-span-5">
+          <div class="bg-white rounded-3xl p-7 border border-gold/35 gold-ring text-center">
+            <div class="w-24 h-24 mx-auto rounded-full border-2 border-gold/60 flex items-center justify-center font-serif text-4xl font-bold text-gold bg-ivory">
+              GH
+            </div>
+            <h2 class="font-serif text-2xl font-bold mt-4 text-espresso">Studio + Academy</h2>
+            <p class="text-xs uppercase tracking-[0.18em] text-espresso/60 mt-1">Hair • Makeup • Nails</p>
+            <div class="mt-6 grid grid-cols-2 gap-3 text-left">
+              <div class="p-3.5 rounded-2xl bg-ivory border border-gold/20">
+                <p class="text-xs font-bold text-gold">Client Desk</p>
+                <p class="text-xs text-espresso/75 mt-1">Extensions, art, party &amp; bridal glam.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-ivory border border-gold/20">
+                <p class="text-xs font-bold text-rosewood">Training Desk</p>
+                <p class="text-xs text-espresso/75 mt-1">Practical modules &amp; portfolio guidance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <p
+    <!-- SERVICES MENU -->
+    <section id="services" class="py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-gold font-bold">The Studio Menu</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Signature Services</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button data-cat="nails" onclick="renderServices('nails')" class="srv-tab px-4 py-2 rounded-full text-xs font-bold bg-espresso text-ivory">Nails</button>
+            <button data-cat="makeup" onclick="renderServices('makeup')" class="srv-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-gold/30 text-espresso">Makeup</button>
+            <button data-cat="hair" onclick="renderServices('hair')" class="srv-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-gold/30 text-espresso">Hair</button>
+          </div>
+        </div>
+
+        <div id="serviceCards" class="grid sm:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ACADEMY SECTION -->
+    <section id="academy" class="py-16 px-4 sm:px-6 bg-champagne/60 border-y border-gold/25">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs uppercase tracking-[0.2em] text-rosewood font-bold">Glam Haus Academy</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Build Real Salon Skills</h2>
+          <p class="text-sm text-espresso/75 mt-2">
+            Structured, practice-first tracks for beginners and working artists looking to level up.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-gold/30 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider font-bold text-gold">Track 01</span>
+              <h3 class="font-serif text-2xl font-bold mt-1">Nail Tech Foundation</h3>
+              <p class="text-sm text-espresso/70 mt-2">Prep, overlays, gel/acrylic extensions, shaping, and clean finishing.</p>
+            </div>
+            <button onclick="openModal('Nail Tech Foundation Course')" class="mt-6 w-full py-2.5 rounded-full border border-espresso text-xs font-bold hover:bg-espresso hover:text-ivory transition">
+              Request Syllabus
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-gold/30 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider font-bold text-rosewood">Track 02</span>
+              <h3 class="font-serif text-2xl font-bold mt-1">Bridal &amp; Party Makeup</h3>
+              <p class="text-sm text-espresso/70 mt-2">Skin prep, undertone matching, long-wear base, and eye artistry.</p>
+            </div>
+            <button onclick="openModal('Bridal & Party Makeup Course')" class="mt-6 w-full py-2.5 rounded-full border border-espresso text-xs font-bold hover:bg-espresso hover:text-ivory transition">
+              Request Syllabus
+            </button>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-gold/30 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider font-bold text-gold">Track 03</span>
+              <h3 class="font-serif text-2xl font-bold mt-1">Hair Styling Mastery</h3>
+              <p class="text-sm text-espresso/70 mt-2">Blowouts, editorial buns, waves, and bridal drape-ready finishes.</p>
+            </div>
+            <button onclick="openModal('Hair Styling Mastery Course')" class="mt-6 w-full py-2.5 rounded-full border border-espresso text-xs font-bold hover:bg-espresso hover:text-ivory transition">
+              Request Syllabus
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & MAP -->
+    <section id="visit" class="py-16 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-gold font-bold">Visit Us</p>
+          <h2 class="font-serif text-3xl font-bold mt-1">Seawoods West, Sector 42</h2>
+          <p class="text-sm text-espresso/75 mt-3 leading-relaxed">
+            Navi Mumbai, Maharashtra • Open Mon–Thu, Sat–Sun (11 AM – 9 PM); Fri (12:30 AM – 9 PM per listing—confirm before visit).
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <button onclick="openModal('Studio Appointment')" class="px-5 py-3 rounded-full bg-espresso text-ivory text-sm font-semibold hover:bg-gold transition">
+              WhatsApp Desk
+            </button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Glam+Haus+Studio+and+Academy+Sector+42+Seawoods+Navi+Mumbai" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full bg-white border border-gold/40 text-espresso text-sm font-semibold">
+              Open in Maps
+            </a>
+          </div>
+        </div>
+        <div class="h-64 rounded-3xl overflow-hidden border border-gold/30">
+          <iframe
+            title="Glam Haus Studio & Academy Map"
+            src="https://maps.google.com/maps?q=Sector%2042%20Seawoods%20West%20Navi%20Mumbai&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gold/25 py-6 px-4 text-center text-xs text-espresso/60">
+    Glam Haus Studio &amp; Academy (Seawoods) • Demo Concept by Aarya
+  </footer>
+
+  <!-- BOOKING / ADMISSION MODAL -->
+  <div id="ghModal" class="hidden fixed inset-0 z-50 bg-espresso/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-ivory w-full max-w-md rounded-3xl p-6 border border-gold/40 relative shadow-xl">
+      <button onclick="closeModal()" aria-label="Close" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white border border-gold/30 text-sm font-bold">✕</button>
+      <h3 class="font-serif text-2xl font-bold text-espresso">Studio &amp; Academy Desk</h3>
+      <p class="text-xs text-espresso/70 mt-1">Send your inquiry directly on WhatsApp.</p>
+
+      <form onsubmit="sendInquiry(event)" class="mt-4 space-y-3">
+        <input id="ghName" type="text" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/30 text-sm" />
+        <select id="ghTopic" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/30 text-sm">
+          <option value="Studio Appointment">Studio Appointment</option>
+          <option value="Nail Extensions & Art">Nail Extensions &amp; Art</option>
+          <option value="Academy Course Inquiry">Academy Course Inquiry</option>
+          <option value="Nail Tech Foundation Course">Nail Tech Foundation Course</option>
+          <option value="Bridal & Party Makeup Course">Bridal &amp; Party Makeup Course</option>
+          <option value="Hair Styling Mastery Course">Hair Styling Mastery Course</option>
+        </select>
+        <input id="ghDate" type="date" class="w-full px-4 py-2.5 rounded-xl bg-white border border-gold/30 text-sm" />
+        <button type="submit" class="w-full py-3 rounded-full bg-espresso text-ivory font-semibold text-sm hover:bg-gold transition">
+          Continue on WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Replace with verified WhatsApp number from studio/DM before outreach (91 + 10 digits)
+    const GLAM_HAUS_WHATSAPP = "91XXXXXXXXXX";
+
+    const services = {
+      nails: [
+        { title: "Gel & Acrylic Extensions", note: "Custom length, clean cuticle work, and glossy seal.", tag: "₹1,800+" },
+        { title: "3D & Charm Nail Art", note: "Bespoke accents, chrome layers, and occasion sets.", tag: "₹1,500+" },
+        { title: "Refills & Safe Removal", note: "Damage-conscious maintenance for healthy nails.", tag: "₹500+" }
+      ],
+      makeup: [
+        { title: "Party & Cocktail Glam", note: "Soft-focus skin finish with tailored lashes.", tag: "₹3,500+" },
+        { title: "Engagement / Sangeet Look", note: "HD base, sculpted eyes, and long-wear lip.", tag: "Custom" },
+        { title: "Bridal Trial & Booking", note: "Personalized consultation for wedding dates.", tag: "On Request" }
+      ],
+      hair: [
+        { title: "Signature Blowout & Waves", note: "Volume, bounce, and frizz control.", tag: "₹900+" },
+        { title: "Editorial & Bridal Buns", note: "Structured updos for ceremonies and shoots.", tag: "₹1,500+" },
+        { title: "Spa & Scalp Ritual", note: "Nourishing repair session between events.", tag: "₹1,200+" }
+      ]
+    };
+
+    function renderServices(cat) {
+      document.querySelectorAll(".srv-tab").forEach(b => {
+        const active = b.dataset.cat === cat;
+        b.className = active
+          ? "srv-tab px-4 py-2 rounded-full text-xs font-bold bg-espresso text-ivory"
+          : "srv-tab px-4 py-2 rounded-full text-xs font-bold bg-white border border-gold/30 text-espresso";
+      });
+
+      document.getElementById("serviceCards").innerHTML = services[cat].map(s => `
+        <div class="bg-white rounded-2xl p-6 border border-gold/25 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-gold">${s.tag}</span>
+            <h3 class="font-serif text-xl font-bold mt-1">${s.title}</h3>
+            <p class="text-sm text-espresso/70 mt-2 leading-relaxed">${s.note}</p>
+          </div>
+          <button onclick="openModal('${s.title}')" class="mt-5 text-left text-xs font-bold text-rosewood hover:underline">
+            Book Slot →
+          </button>
+        </div>
+      `).join("");
+    }
+
+    renderServices("nails");
+
+    function openModal(topic) {
+      document.getElementById("ghModal").classList.remove("hidden");
+      const sel = document.getElementById("ghTopic");
+      if ([...sel.options].some(o => o.value === topic)) sel.value = topic;
+    }
+
+    function closeModal() {
+      document.getElementById("ghModal").classList.add("hidden");
+    }
+
+    function sendInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById("ghName").value.trim();
+      const topic = document.getElementById("ghTopic").value;
+      const date = document.getElementById("ghDate").value;
+      let msg = `Hi Glam Haus Studio & Academy (Seawoods)! I'm ${name}. Inquiry for: *${topic}*.`;
+      if (date) msg += `\nPreferred Date: ${date}`;
+      window.open(`https://wa.me/${GLAM_HAUS_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+      closeModal();
+    }
+  </script>
+</body>
+</html>
